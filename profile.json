@@ -1,0 +1,77 @@
+{
+  "terminal_id": "alireza@python",
+  "name": "Alireza Afkari",
+  "role": "Python Developer | Junior AI/ML",
+  "origin": "Undergraduate Student",
+  "education": "Computer Engineering | Semester 5",
+  "current": "Islamic Azad University, Kermanshah",
+  "focus": "Python | AI & Machine Learning",
+  "experience": "Academic & Personal Projects",
+  "languages": "Python | C++ (Beginner)",
+  "frontend": "HTML | CSS | JavaScript",
+  "backend": "Python Fundamentals",
+  "database": "AI / ML Foundations",
+  "infra": "Git | GitHub | Android Studio",
+  "email": "Python Development",
+  "telegram": "AI / Machine Learning",
+  "linkedin": "OTIUM Website | Classic App",
+  "github_username": "alirezaaf2006-sudo",
+  "website": "",
+  "skills": {
+    "Programming": [
+      "Python",
+      "C++ (beginner)"
+    ],
+    "Web Development": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP (project use)"
+    ],
+    "AI & Machine Learning": [
+      "Machine Learning fundamentals",
+      "Learning in progress"
+    ],
+    "Developer Tools": [
+      "Git",
+      "GitHub",
+      "Android Studio"
+    ]
+  },
+  "projects": [
+    {
+      "name": "OTIUM Digital Menu",
+      "type": "Web project",
+      "description": "QR-code digital menu website for a café.",
+      "status": "Project work"
+    },
+    {
+      "name": "Classic",
+      "type": "Android app",
+      "description": "Persian-language classic-cinema app concept and Android Studio project.",
+      "status": "In development"
+    }
+  ],
+  "education_records": [
+    {
+      "degree": "B.Sc. Computer Engineering",
+      "field": "Computer Engineering",
+      "school": "Islamic Azad University",
+      "city": "Kermanshah",
+      "period": "Semester 5",
+      "gpa": "In progress",
+      "status": "Current Student"
+    }
+  ],
+  "languages_spoken": [],
+  "_meta": {
+    "purpose": "Profile information based on details confirmed by Alireza. Add contact links, certificates, and new skills only after verifying them.",
+    "build_order": [
+      "python -m pip install -r requirements.txt",
+      "python build_profile.py",
+      "python scripts/fix_alignment.py",
+      "python scripts/widen_canvas.py",
+      "python scripts/build_sections.py"
+    ]
+  }
+}
